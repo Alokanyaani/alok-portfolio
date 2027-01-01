@@ -81,7 +81,7 @@ http://YOUR_IP_ADDRESS:8000
 
 I'm Alok Kumar, a Computer Science and Information Technology undergraduate, software developer and competitive programmer passionate about backend development, data structures and algorithms.
 
-- 1,000+ LeetCode problems solved
+- 1,100+ LeetCode problems solved
 - 150+ Codeforces problems solved
 - Java and Spring Boot developer
 - B.Tech CGPA: 7.45
