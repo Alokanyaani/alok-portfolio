@@ -40,7 +40,6 @@ Portfolio/
 │   ├── Profile images
 │   ├── favicon.png
 │   └── Alok-Kumar-Resume.pdf
-├── robots.txt
 └── README.md
 ```
 
